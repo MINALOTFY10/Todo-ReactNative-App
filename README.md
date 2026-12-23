@@ -1,34 +1,20 @@
 # Todo App with React Native
 
-## Description
+A simple to-do list for the phone: add a task, edit it, or delete it after a confirmation. Tasks last until the app closes.
 
-A Todo App made with React Native for managing tasks. It provides a simple and intuitive user interface that makes it easy to add, delete tasks. The app is built using the React Native framework, which provides a powerful and flexible platform for creating mobile applications.
+<video src="https://user-images.githubusercontent.com/99563220/215019137-a6a59f03-064b-4cd4-bd7f-dd66b060394e.mp4" width="180"></video>
 
-## Features
+## Built with
 
-- Create new tasks
-- Edit existing tasks
-- Delete tasks
-- Mark tasks as complete
+React Native and Expo (SDK 46).
 
+## Run it locally
 
-## Installation
+```bash
+git clone https://github.com/MINALOTFY10/Todo-ReactNative-App.git
+cd Todo-ReactNative-App
+npm install
+npm start
+```
 
-1. Clone this repository to your local machine
-2. Run `npm install` to install all dependencies
-3. Run `npm start` to start the app
-
-## Technologies Used
-
-- React Native
-- Expo
-- React Navigation
-
-
-## Video
-<video src='https://user-images.githubusercontent.com/99563220/215019137-a6a59f03-064b-4cd4-bd7f-dd66b060394e.mp4' width=180/>
-
-## Contributors
-
-- [Mina Lotfy](https://github.com/MINALOTFY10)
-
+Then open it in an Android or iOS emulator.
